@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore animals from around the world. Search and discover mammals, birds, reptiles, amphibians, and fish.">
+    <title>Explore Animals | Wildlife Explorer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar site-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            <span class="brand-icon">🌿</span>
+            Wildlife Explorer
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#siteMenu"
+                aria-controls="siteMenu"
+                aria-label="Open navigation menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+    </div>
+</nav>
+
+<!-- RIGHT-SIDE NAVIGATION MENU -->
+<div class="offcanvas offcanvas-end wildlife-offcanvas"
+     tabindex="-1"
+     id="siteMenu"
+     aria-labelledby="siteMenuLabel">
+
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="siteMenuLabel">
+            🌿 Wildlife Explorer
+        </h5>
+
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close menu">
+        </button>
+    </div>
+
+    <div class="offcanvas-body">
+
+        <p class="menu-heading">EXPLORE</p>
+
+        <a class="menu-link" href="index.html">
+            <span>🏠</span> Home
+        </a>
+
+        <a class="menu-link active" href="explore.html" aria-current="page">
+            <span>🐾</span> Explore Animals
+        </a>
+
+        <a class="menu-link" href="backyard.html">
+            <span>📍</span> Explore Your Backyard
+        </a>
+
+        <a class="menu-link" href="habitats.html">
+            <span>🌳</span> Habitats
+        </a>
+
+        <a class="menu-link" href="conservation.html">
+            <span>🌎</span> Conservation
+        </a>
+
+        <a class="menu-link" href="quiz.html">
+            <span>🧠</span> Wildlife Quiz
+        </a>
+
+        <div class="menu-divider"></div>
+
+        <p class="menu-heading">ANIMAL CATEGORIES</p>
+
+        <a class="menu-link" href="mammals.html">
+            Mammals
+        </a>
+
+        <a class="menu-link" href="birds.html">
+            Birds
+        </a>
+
+        <a class="menu-link" href="reptiles.html">
+            Reptiles
+        </a>
+
+        <a class="menu-link" href="amphibians.html">
+            Amphibians
+        </a>
+
+        <a class="menu-link" href="fish.html">
+            Fish
+        </a>
+
+        <div class="menu-divider"></div>
+
+        <p class="menu-heading">YOUR WILDLIFE EXPLORER</p>
+
+        <a class="menu-link" href="collection.html">
+            ⭐ My Collection
+        </a>
+
+        <a class="menu-link" href="contact.html">
+            ✉️ Contact
+        </a>
+
+    </div>
+</div>
+
+<main>
+
+    <!-- PAGE INTRO -->
+    <section class="explore-hero">
+        <div class="container text-center">
+            <span class="section-eyebrow">DISCOVER THE DIVERSITY OF LIFE</span>
+            <h1>Explore the animal kingdom.</h1>
+            <p>
+                From familiar favorites to extraordinary discoveries,
+                find an animal that sparks your curiosity.
+            </p>
+        </div>
+    </section>
+
+    <!-- SEARCH AND FILTERS -->
+    <section class="explore-controls">
+        <div class="container">
+
+            <div class="animal-search-wrapper">
+                <label for="animalSearch" class="visually-hidden">Search animals</label>
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <input
+                    type="search"
+                    id="animalSearch"
+                    class="animal-search"
+                    placeholder="Search animals by name..."
+                    autocomplete="off">
+            </div>
+
+            <div class="filter-heading">
+                <h2>Browse by classification</h2>
+                <button type="button" id="clearFilters" class="clear-filters">
+                    Clear filters
+                </button>
+            </div>
+
+            <div class="filter-buttons" role="group" aria-label="Filter animals by classification">
+                <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">
+                    All Animals
+                </button>
+                <button class="filter-btn" type="button" data-filter="mammal" aria-pressed="false">
+                    Mammals
+                </button>
+                <button class="filter-btn" type="button" data-filter="bird" aria-pressed="false">
+                    Birds
+                </button>
+                <button class="filter-btn" type="button" data-filter="reptile" aria-pressed="false">
+                    Reptiles
+                </button>
+                <button class="filter-btn" type="button" data-filter="amphibian" aria-pressed="false">
+                    Amphibians
+                </button>
+                <button class="filter-btn" type="button" data-filter="fish" aria-pressed="false">
+                    Fish
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ANIMAL DIRECTORY -->
+    <section class="animal-directory">
+        <div class="container">
+
+            <div class="directory-heading">
+                <div>
+                    <span class="section-eyebrow">WILDLIFE DIRECTORY</span>
+                    <h2>Meet the animals</h2>
+                </div>
+
+                <p id="resultCount" aria-live="polite">Showing 20 animals</p>
+            </div>
+
+<div class="row g-4" id="animalGrid">
+
+    <!-- MAMMALS -->
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="mammal" data-name="cheetah">
+        <article class="directory-card">
+            <img src="cheetah.jpg" alt="Cheetah">
+            <div class="directory-card-body">
+                <span class="animal-type">MAMMAL</span>
+                <h3>Cheetah</h3>
+                <p>A fast-running predator recognized by its distinctive spotted coat.</p>
+                <a href="cheetah.html" class="card-link">View Cheetah Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="mammal" data-name="elephant">
+        <article class="directory-card">
+            <img src="elephant.webp" alt="Elephant">
+            <div class="directory-card-body">
+                <span class="animal-type">MAMMAL</span>
+                <h3>Elephant</h3>
+                <p>Intelligent giants recognized for their trunks and strong social bonds.</p>
+                <a href="animal.html?animal=elephant" class="card-link">View Elephant Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="mammal" data-name="jaguar">
+        <article class="directory-card">
+            <img src="jaguar.jpg" alt="Jaguar">
+            <div class="directory-card-body">
+                <span class="animal-type">MAMMAL</span>
+                <h3>Jaguar</h3>
+                <p>A powerful big cat native to the forests and wetlands of the Americas.</p>
+                <a href="animal.html?animal=jaguar" class="card-link">View Jaguar Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="mammal" data-name="kangaroo">
+        <article class="directory-card">
+            <img src="kangaroo.jpg" alt="Kangaroo">
+            <div class="directory-card-body">
+                <span class="animal-type">MAMMAL</span>
+                <h3>Kangaroo</h3>
+                <p>An iconic Australian marsupial known for its powerful hopping movement.</p>
+                <a href="animal.html?animal=kangaroo" class="card-link">View Kangaroo Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <!-- BIRDS -->
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="bird" data-name="toucan">
+        <article class="directory-card">
+            <img src="toucan.jpg" alt="Toucan">
+            <div class="directory-card-body">
+                <span class="animal-type">BIRD</span>
+                <h3>Toucan</h3>
+                <p>A colorful tropical bird with a distinctive oversized bill.</p>
+                <a href="animal.html?animal=toucan" class="card-link">View Toucan Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="bird" data-name="crow">
+        <article class="directory-card">
+            <img src="crow.jpg" alt="Crow">
+            <div class="directory-card-body">
+                <span class="animal-type">BIRD</span>
+                <h3>Crow</h3>
+                <p>An intelligent and adaptable bird known for solving problems.</p>
+                <a href="animal.html?animal=crow" class="card-link">View Crow Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="bird" data-name="falcon">
+        <article class="directory-card">
+            <img src="falcon.jpg" alt="Falcon">
+            <div class="directory-card-body">
+                <span class="animal-type">BIRD</span>
+                <h3>Falcon</h3>
+                <p>An agile bird of prey with exceptional eyesight and flight skills.</p>
+                <a href="animal.html?animal=falcon" class="card-link">View Falcon Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="bird" data-name="pelican">
+        <article class="directory-card">
+            <img src="pelican.jpg" alt="Pelican">
+            <div class="directory-card-body">
+                <span class="animal-type">BIRD</span>
+                <h3>Pelican</h3>
+                <p>A large waterbird with a distinctive expandable throat pouch.</p>
+                <a href="animal.html?animal=pelican" class="card-link">View Pelican Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <!-- REPTILES -->
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="reptile" data-name="gecko">
+        <article class="directory-card">
+            <img src="gecko.webp" alt="Gecko">
+            <div class="directory-card-body">
+                <span class="animal-type">REPTILE</span>
+                <h3>Gecko</h3>
+                <p>A small reptile known for its climbing abilities and specialized toe pads.</p>
+                <a href="animal.html?animal=gecko" class="card-link">View Gecko Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="reptile" data-name="crocodile">
+        <article class="directory-card">
+            <img src="crocodile.jpg" alt="Crocodile">
+            <div class="directory-card-body">
+                <span class="animal-type">REPTILE</span>
+                <h3>Crocodile</h3>
+                <p>A powerful semiaquatic predator with strong jaws and a muscular tail.</p>
+                <a href="animal.html?animal=crocodile" class="card-link">View Crocodile Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="reptile" data-name="chameleon">
+        <article class="directory-card">
+            <img src="chameleon.jpg" alt="Chameleon">
+            <div class="directory-card-body">
+                <span class="animal-type">REPTILE</span>
+                <h3>Chameleon</h3>
+                <p>A remarkable lizard with independently moving eyes and color-changing abilities.</p>
+                <a href="animal.html?animal=chameleon" class="card-link">View Chameleon Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="reptile" data-name="komodo dragon">
+        <article class="directory-card">
+            <img src="komododragon.jpg" alt="Komodo dragon">
+            <div class="directory-card-body">
+                <span class="animal-type">REPTILE</span>
+                <h3>Komodo Dragon</h3>
+                <p>The world's largest living lizard, native to Indonesian islands.</p>
+                <a href="animal.html?animal=komodo-dragon" class="card-link">View Komodo Dragon Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <!-- AMPHIBIANS -->
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="amphibian" data-name="axolotl">
+        <article class="directory-card">
+            <img src="axolotl.jpg" alt="Axolotl">
+            <div class="directory-card-body">
+                <span class="animal-type">AMPHIBIAN</span>
+                <h3>Axolotl</h3>
+                <p>An aquatic salamander famous for its remarkable regenerative abilities.</p>
+                <a href="animal.html?animal=axolotl" class="card-link">View Axolotl Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="amphibian" data-name="bullfrog">
+        <article class="directory-card">
+            <img src="bullfrog.jpg" alt="Bullfrog">
+            <div class="directory-card-body">
+                <span class="animal-type">AMPHIBIAN</span>
+                <h3>Bullfrog</h3>
+                <p>A large frog recognized for its deep, booming call.</p>
+                <a href="animal.html?animal=bullfrog" class="card-link">View Bullfrog Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="amphibian" data-name="newt">
+        <article class="directory-card">
+            <img src="newt.webp" alt="Newt">
+            <div class="directory-card-body">
+                <span class="animal-type">AMPHIBIAN</span>
+                <h3>Newt</h3>
+                <p>A small amphibian that often lives in both aquatic and terrestrial environments.</p>
+                <a href="animal.html?animal=newt" class="card-link">View Newt Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="amphibian" data-name="tree frog">
+        <article class="directory-card">
+            <img src="treefrog.jpg" alt="Tree frog">
+            <div class="directory-card-body">
+                <span class="animal-type">AMPHIBIAN</span>
+                <h3>Tree Frog</h3>
+                <p>A climbing frog often found resting on leaves and branches.</p>
+                <a href="animal.html?animal=tree-frog" class="card-link">View Tree Frog Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <!-- FISH -->
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="fish" data-name="clownfish">
+        <article class="directory-card">
+            <img src="clownfish.jpg" alt="Clownfish">
+            <div class="directory-card-body">
+                <span class="animal-type">FISH</span>
+                <h3>Clownfish</h3>
+                <p>A colorful reef fish known for living among sea anemones.</p>
+                <a href="animal.html?animal=clownfish" class="card-link">View Clownfish Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="fish" data-name="barracuda">
+        <article class="directory-card">
+            <img src="barracuda.jpg" alt="Barracuda">
+            <div class="directory-card-body">
+                <span class="animal-type">FISH</span>
+                <h3>Barracuda</h3>
+                <p>A streamlined predatory fish with a powerful tail and sharp teeth.</p>
+                <a href="animal.html?animal=barracuda" class="card-link">View Barracuda Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="fish" data-name="seahorse">
+        <article class="directory-card">
+            <img src="seahorse.webp" alt="Seahorse">
+            <div class="directory-card-body">
+                <span class="animal-type">FISH</span>
+                <h3>Seahorse</h3>
+                <p>A unique fish with an upright swimming posture and curled tail.</p>
+                <a href="animal.html?animal=seahorse" class="card-link">View Seahorse Profile →</a>
+            </div>
+        </article>
+    </div>
+
+    <div class="col-sm-6 col-lg-4 col-xl-3 animal-item" data-category="fish" data-name="whale shark">
+        <article class="directory-card">
+            <img src="whaleshark.jpg" alt="Whale shark">
+            <div class="directory-card-body">
+                <span class="animal-type">FISH</span>
+                <h3>Whale Shark</h3>
+                <p>The largest living fish, recognized by its distinctive spotted pattern.</p>
+                <a href="animal.html?animal=whale-shark" class="card-link">View Whale Shark Profile →</a>
+            </div>
+        </article>
+    </div>
+
+</div>
+
+
+
+           
+
+            <!-- NO RESULTS MESSAGE -->
+            <div id="noResults" class="no-results" hidden>
+                <div class="no-results-icon">🔎</div>
+                <h3>No animals found</h3>
+                <p>Try another search term or choose a different category.</p>
+                <button type="button" class="btn btn-explore" id="resetSearch">
+                    Show all animals
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <a class="footer-brand" href="index.html">🌿 Wildlife Explorer</a>
+            <p>Discover. Explore. Appreciate wildlife.</p>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Wildlife Explorer. Explore and appreciate our natural world.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="explore.js"></script>
+</body>
+</html>

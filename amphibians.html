@@ -17,41 +17,110 @@
 <body>
 
 <!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="index.html">Wildlife Explorer</a>
+<nav class="navbar site-navbar">
+    <div class="container">
 
-    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+        <a class="navbar-brand" href="index.html">
+            <span class="brand-icon">🌿</span>
+            Wildlife Explorer
+        </a>
 
-    <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav ms-auto">
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#siteMenu"
+                aria-controls="siteMenu"
+                aria-label="Open navigation menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
 
-        <li class="nav-item">
-          <a class="nav-link" href="index.html">Home</a>
-        </li>
-
-        <!-- Dropdown -->
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle active" data-bs-toggle="dropdown">Animals</a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="mammals.html">Mammals</a></li>
-            <li><a class="dropdown-item" href="birds.html">Birds</a></li>
-            <li><a class="dropdown-item" href="reptiles.html">Reptiles</a></li>
-            <li><a class="dropdown-item" href="amphibians.html">Amphibians</a></li>
-            <li><a class="dropdown-item" href="fish.html">Fish</a></li>
-          </ul>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="contact.html">Contact</a>
-        </li>
-
-      </ul>
     </div>
-  </div>
 </nav>
+
+<!-- RIGHT-SIDE NAVIGATION MENU -->
+<div class="offcanvas offcanvas-end wildlife-offcanvas"
+     tabindex="-1"
+     id="siteMenu"
+     aria-labelledby="siteMenuLabel">
+
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="siteMenuLabel">
+            🌿 Wildlife Explorer
+        </h5>
+
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close menu">
+        </button>
+    </div>
+
+    <div class="offcanvas-body">
+
+        <p class="menu-heading">EXPLORE</p>
+
+        <a class="menu-link" href="index.html">
+            <span>🏠</span> Home
+        </a>
+
+        <a class="menu-link" href="explore.html">
+            <span>🐾</span> Explore Animals
+        </a>
+
+        <a class="menu-link" href="backyard.html">
+            <span>📍</span> Explore Your Backyard
+        </a>
+
+        <a class="menu-link" href="habitats.html">
+            <span>🌳</span> Habitats
+        </a>
+
+        <a class="menu-link" href="conservation.html">
+            <span>🌎</span> Conservation
+        </a>
+
+        <a class="menu-link" href="quiz.html">
+            <span>🧠</span> Wildlife Quiz
+        </a>
+
+        <div class="menu-divider"></div>
+
+        <p class="menu-heading">ANIMAL CATEGORIES</p>
+
+        <a class="menu-link" href="mammals.html">
+            Mammals
+        </a>
+
+        <a class="menu-link" href="birds.html">
+            Birds
+        </a>
+
+        <a class="menu-link" href="reptiles.html">
+            Reptiles
+        </a>
+
+        <a class="menu-link active" href="amphibians.html" aria-current="page">
+            Amphibians
+        </a>
+
+        <a class="menu-link" href="fish.html">
+            Fish
+        </a>
+
+        <div class="menu-divider"></div>
+
+        <p class="menu-heading">YOUR WILDLIFE EXPLORER</p>
+
+        <a class="menu-link" href="collection.html">
+            ⭐ My Collection
+        </a>
+
+        <a class="menu-link" href="contact.html">
+            ✉️ Contact
+        </a>
+
+    </div>
+</div>
 
 <!-- PAGE CONTENT -->
 <div class="container mt-4">

@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore wildlife that may live near you with Wildlife Explorer.">
+    <title>Explore Your Backyard | Wildlife Explorer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar site-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            <span class="brand-icon">🌿</span>
+            Wildlife Explorer
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#siteMenu"
+                aria-controls="siteMenu"
+                aria-label="Open navigation menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+    </div>
+</nav>
+
+<!-- RIGHT-SIDE NAVIGATION MENU -->
+<div class="offcanvas offcanvas-end wildlife-offcanvas"
+     tabindex="-1"
+     id="siteMenu"
+     aria-labelledby="siteMenuLabel">
+
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="siteMenuLabel">
+            🌿 Wildlife Explorer
+        </h5>
+
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close menu">
+        </button>
+    </div>
+
+    <div class="offcanvas-body">
+
+        <p class="menu-heading">EXPLORE</p>
+
+        <a class="menu-link" href="index.html">
+            <span>🏠</span> Home
+        </a>
+
+        <a class="menu-link" href="explore.html">
+            <span>🐾</span> Explore Animals
+        </a>
+
+        <a class="menu-link active" href="backyard.html" aria-current="page">
+            <span>📍</span> Explore Your Backyard
+        </a>
+
+        <a class="menu-link" href="habitats.html">
+            <span>🌳</span> Habitats
+        </a>
+
+        <a class="menu-link" href="conservation.html">
+            <span>🌎</span> Conservation
+        </a>
+
+        <a class="menu-link" href="quiz.html">
+            <span>🧠</span> Wildlife Quiz
+        </a>
+
+        <div class="menu-divider"></div>
+
+        <p class="menu-heading">ANIMAL CATEGORIES</p>
+
+        <a class="menu-link" href="mammals.html">
+            Mammals
+        </a>
+
+        <a class="menu-link" href="birds.html">
+            Birds
+        </a>
+
+        <a class="menu-link" href="reptiles.html">
+            Reptiles
+        </a>
+
+        <a class="menu-link" href="amphibians.html">
+            Amphibians
+        </a>
+
+        <a class="menu-link" href="fish.html">
+            Fish
+        </a>
+
+        <div class="menu-divider"></div>
+
+        <p class="menu-heading">YOUR WILDLIFE EXPLORER</p>
+
+        <a class="menu-link" href="collection.html">
+            ⭐ My Collection
+        </a>
+
+        <a class="menu-link" href="contact.html">
+            ✉️ Contact
+        </a>
+
+    </div>
+</div>
+
+<main>
+
+    <!-- HERO -->
+    <section class="backyard-hero">
+        <div class="container text-center">
+            <span class="section-eyebrow">WILDLIFE IS CLOSER THAN YOU THINK</span>
+            <h1>Explore Your Backyard</h1>
+            <p>
+                Discover the fascinating animals that may live in your
+                local environment.
+            </p>
+        </div>
+    </section>
+
+    <!-- LOCATION SEARCH -->
+    <section class="backyard-search-section">
+        <div class="container">
+            <div class="backyard-search-card">
+                <div class="text-center mb-4">
+                    <span class="section-eyebrow">START EXPLORING</span>
+                    <h2>Where would you like to explore?</h2>
+                    <p>Choose a region to discover examples of its wildlife.</p>
+                </div>
+
+                <form id="backyardForm">
+                    <div class="row g-3 align-items-end">
+                        <div class="col-lg-5">
+                            <label for="backyardLocation" class="form-label">
+                                City or ZIP code (optional)
+                            </label>
+                            <input
+                                type="text"
+                                class="form-control backyard-input"
+                                id="backyardLocation"
+                                placeholder="Example: Newark or 07102"
+                            >
+                        </div>
+
+                        <div class="col-lg-4">
+                            <label for="backyardRegion" class="form-label">
+                                Region
+                            </label>
+                            <select
+                                class="form-select backyard-input"
+                                id="backyardRegion"
+                                required
+                            >
+                                <option value="">Choose a region</option>
+                                <option value="new-jersey">New Jersey</option>
+                            </select>
+                        </div>
+
+                        <div class="col-lg-3">
+                            <button type="submit" class="btn btn-explore w-100">
+                                Discover Wildlife →
+                            </button>
+                        </div>
+                    </div>
+                </form>
+
+                <p class="backyard-privacy-note">
+                    <span>🌱</span>
+                    Your location is not tracked or stored. You choose what
+                    information to enter.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="backyard-results-section" id="wildlifeResults" hidden>
+        <div class="container">
+
+            <div class="backyard-results-heading">
+                <div>
+                    <span class="section-eyebrow">YOUR LOCAL WILDLIFE GUIDE</span>
+                    <h2 id="resultsTitle">Wildlife in New Jersey</h2>
+                    <p id="resultsDescription">
+                        Explore animals that may be found in this region.
+                    </p>
+                </div>
+                <span class="wildlife-count" id="wildlifeCount"></span>
+            </div>
+
+            <div class="backyard-note">
+                <strong>About these results</strong>
+                <p>
+                    These are examples of wildlife associated with this
+                    region, not confirmed sightings at your exact address.
+                    Animal presence varies by habitat, season, and location.
+                </p>
+            </div>
+
+            <div class="row g-4" id="backyardAnimalGrid"></div>
+
+        </div>
+    </section>
+
+    <!-- EMPTY / INTRO STATE -->
+    <section class="backyard-intro-section" id="backyardIntro">
+        <div class="container text-center">
+            <div class="backyard-intro-icon">🦉</div>
+            <h2>Every habitat has a story.</h2>
+            <p>
+                From neighborhood parks to forests and wetlands,
+                wildlife can be found in many places. Choose a region
+                above to begin discovering its animals.
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <a class="footer-brand" href="index.html">🌿 Wildlife Explorer</a>
+                <p>Discover. Explore. Appreciate wildlife.</p>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Wildlife Explorer. Explore and appreciate our natural world.</p>
+            </div>
+        </div>
+    </footer>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="backyard.js"></script>
+</body>
+</html>

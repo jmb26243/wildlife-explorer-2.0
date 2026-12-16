@@ -1,102 +1,322 @@
-<!-- DEVELOPER: Joseph Bradley, IS117-002, Spring 2026 -->
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Wildlife Explorer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover fascinating wildlife from around the world with Wildlife Explorer.">
+    <title>Wildlife Explorer | Discover the Wild</title>
 
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<!-- NAVBAR WITH DROPDOWN (2-TIER NAVIGATION) -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="index.html">Wildlife Explorer</a>
+<!-- NAVIGATION -->
 
-    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+<nav class="navbar site-navbar">
+    <div class="container">
 
-    <div class="collapse navbar-collapse" id="nav">
-      <ul class="navbar-nav ms-auto">
+        <a class="navbar-brand" href="index.html">
+            <span class="brand-icon">🌿</span>
+            Wildlife Explorer
+        </a>
 
-        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#siteMenu"
+                aria-controls="siteMenu"
+                aria-label="Open navigation menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
 
-        <!-- DROPDOWN -->
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Animals</a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="mammals.html">Mammals</a></li>
-            <li><a class="dropdown-item" href="birds.html">Birds</a></li>
-            <li><a class="dropdown-item" href="reptiles.html">Reptiles</a></li>
-            <li><a class="dropdown-item" href="amphibians.html">Amphibians</a></li>
-            <li><a class="dropdown-item" href="fish.html">Fish</a></li> 
-          </ul>
-        </li>
-
-        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-
-      </ul>
     </div>
-  </div>
 </nav>
 
-<!-- HERO SECTION (DIFFERENT FROM OTHER PAGES) -->
-<div class="container text-center mt-5">
-    <h1>Welcome to Wildlife Explorer</h1>
-    <p class="lead">Discover animals from around the world</p>
+<!-- RIGHT-SIDE NAVIGATION MENU -->
+<div class="offcanvas offcanvas-end wildlife-offcanvas"
+     tabindex="-1"
+     id="siteMenu"
+     aria-labelledby="siteMenuLabel">
+
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="siteMenuLabel">
+            🌿 Wildlife Explorer
+        </h5>
+
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close menu">
+        </button>
+    </div>
+
+    <div class="offcanvas-body">
+
+        <p class="menu-heading">EXPLORE</p>
+
+        <a class="menu-link active" href="index.html">
+            <span>🏠</span> Home
+        </a>
+
+        <a class="menu-link" href="explore.html">
+            <span>🐾</span> Explore Animals
+        </a>
+
+        <a class="menu-link" href="backyard.html">
+            <span>📍</span> Explore Your Backyard
+        </a>
+
+        <a class="menu-link" href="habitats.html">
+            <span>🌳</span> Habitats
+        </a>
+
+        <a class="menu-link" href="conservation.html">
+            <span>🌎</span> Conservation
+        </a>
+
+        <a class="menu-link" href="quiz.html">
+            <span>🧠</span> Wildlife Quiz
+        </a>
+
+        <div class="menu-divider"></div>
+
+        <p class="menu-heading">ANIMAL CATEGORIES</p>
+
+        <a class="menu-link" href="mammals.html">Mammals</a>
+        <a class="menu-link" href="birds.html">Birds</a>
+        <a class="menu-link" href="reptiles.html">Reptiles</a>
+        <a class="menu-link" href="amphibians.html">Amphibians</a>
+        <a class="menu-link" href="fish.html">Fish</a>
+
+        <div class="menu-divider"></div>
+
+        <p class="menu-heading">YOUR WILDLIFE EXPLORER</p>
+
+        <a class="menu-link" href="collection.html">
+            <span>⭐</span> My Collection
+        </a>
+
+        <a class="menu-link" href="contact.html">
+            <span>✉️</span> Contact
+        </a>
+
+    </div>
 </div>
 
-<!-- FEATURED SECTION -->
-<div class="container mt-5">
 
-  <h2 class="text-center mb-4">Today's Featured Animals</h2>
 
-  <!-- TOP ROW (2 CARDS) -->
-  <div class="row justify-content-center">
+<main>
 
-    <div class="col-md-5">
-      <div class="card h-100 shadow">
-        <img src="cheetah.jpg" class="card-img-top">
-        <div class="card-body text-center">
-          <h5 class="card-title">Cheetah</h5>
-          <p class="card-text">World's fastest land animal.</p>
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 hero-content">
+                    <span class="eyebrow">DISCOVER · EXPLORE · LEARN</span>
+
+                    <h1>Discover the<br><span>wonders of wildlife.</span></h1>
+
+                    <p class="hero-description">
+                        From the deepest oceans to the tallest forests,
+                        explore the incredible animals that share our planet.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#categories" class="btn btn-explore">
+                            Explore Animals <span aria-hidden="true">→</span>
+                        </a>
+                        <a href="#featured" class="btn btn-outline-explore">
+                            Meet the Animals
+                        </a>
+                    </div>
+
+                    <div class="hero-note">
+                        <span>🌎</span>
+                        <span>One planet. Millions of amazing species.</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="hero-image-wrapper">
+                        <img src="cheetah.jpg"
+                             alt="Cheetah resting in its natural habitat"
+                             class="hero-image">
+                        <div class="image-caption">
+                            <span class="caption-label">WILDLIFE SPOTLIGHT</span>
+                            <strong>The beauty of the wild</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
+    </section>
 
-    <div class="col-md-5">
-      <div class="card h-100 shadow">
-        <img src="geckoo.jpg" class="card-img-top">
-        <div class="card-body text-center">
-          <h5 class="card-title">Gecko</h5>
-          <p class="card-text">Can walk vertically on flat surfaces.</p>
+    <!-- INTRODUCTION -->
+    <section class="intro-section">
+        <div class="container text-center">
+            <span class="section-eyebrow">YOUR WILDLIFE JOURNEY STARTS HERE</span>
+            <h2>Explore a world full of life</h2>
+            <p class="section-description">
+                Discover fascinating species, learn about their habitats,
+                and uncover the unique traits that make every animal special.
+            </p>
         </div>
-      </div>
-    </div>
+    </section>
 
-  </div>
+    <!-- FEATURED ANIMALS -->
+    <section class="featured-section" id="featured">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <span class="section-eyebrow">GET TO KNOW THE WILD</span>
+                    <h2>Featured animals</h2>
+                    <p>Meet a few of the remarkable species on our planet.</p>
+                </div>
+                <a href="#categories" class="text-link">
+                    Explore categories →
+                </a>
+            </div>
 
-  <!-- BOTTOM ROW (1 CENTERED CARD) -->
-  <div class="row justify-content-center mt-4">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <article class="animal-card">
+                        <img src="cheetah.jpg" alt="Cheetah sitting in grass">
+                        <div class="animal-card-body">
+                            <span class="animal-type">MAMMAL</span>
+                            <h3>Cheetah</h3>
+                            <p>
+                                Famous for its incredible speed, the cheetah
+                                is the fastest land animal.
+                            </p>
+                            <a href="mammals.html" class="card-link">
+                                Explore mammals →
+                            </a>
+                        </div>
+                    </article>
+                </div>
 
-    <div class="col-md-6">
-      <div class="card h-100 shadow">
-        <img src="octopus.webp" class="card-img-top">
-        <div class="card-body text-center">
-          <h5 class="card-title">Octopus</h5>
-          <p class="card-text">Known for intelligence and camouflage.</p>
+                <div class="col-md-6 col-lg-4">
+                    <article class="animal-card">
+                        <img src="gecko.webp" alt="Gecko resting on a surface">
+                        <div class="animal-card-body">
+                            <span class="animal-type">REPTILE</span>
+                            <h3>Gecko</h3>
+                            <p>
+                                These remarkable reptiles can climb smooth
+                                surfaces using specialized toe pads.
+                            </p>
+                            <a href="reptiles.html" class="card-link">
+                                Explore reptiles →
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="animal-card">
+                        <img src="octopus.webp" alt="Octopus underwater">
+                        <div class="animal-card-body">
+                            <span class="animal-type">MARINE LIFE</span>
+                            <h3>Octopus</h3>
+                            <p>
+                                Known for their intelligence, octopuses
+                                can solve problems and change color.
+                            </p>
+                            <a href="fish.html" class="card-link">
+                                Explore aquatic life →
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </div>
-      </div>
+    </section>
+
+    <!-- ANIMAL CATEGORIES -->
+    <section class="categories-section" id="categories">
+        <div class="container">
+            <div class="text-center categories-heading">
+                <span class="section-eyebrow">FIND YOUR NEXT DISCOVERY</span>
+                <h2>Explore animal groups</h2>
+                <p>Choose a category and start exploring.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-6 col-lg">
+                    <a href="mammals.html" class="category-card">
+                        <img src="elephant.webp" alt="Elephant">
+                        <h3>Mammals</h3>
+                    </a>
+                </div>
+
+                <div class="col-6 col-lg">
+                    <a href="birds.html" class="category-card">
+                        <img src="toucan.jpg" alt="Toucan">
+                        <h3>Birds</h3>
+                    </a>
+                </div>
+
+                <div class="col-6 col-lg">
+                    <a href="reptiles.html" class="category-card">
+                        <img src="chameleon.jpg" alt="Chameleon">
+                        <h3>Reptiles</h3>
+                    </a>
+                </div>
+
+                <div class="col-6 col-lg">
+                    <a href="amphibians.html" class="category-card">
+                        <img src="bullfrog.jpg" alt="Bullfrog">
+                        <h3>Amphibians</h3>
+                    </a>
+                </div>
+
+                <div class="col-6 col-lg">
+                    <a href="fish.html" class="category-card">
+                        <img src="clownfish.jpg" alt="Clownfish">
+                        <h3>Fish</h3>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="cta-section">
+        <div class="container text-center">
+            <span class="section-eyebrow">THERE IS ALWAYS MORE TO DISCOVER</span>
+            <h2>Curiosity brings us closer to nature.</h2>
+            <p>
+                Keep exploring and discover what makes our planet so extraordinary.
+            </p>
+            <a href="#categories" class="btn btn-cta">Start Exploring →</a>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <a class="footer-brand" href="index.html">🌿 Wildlife Explorer</a>
+            <p>Discover. Explore. Appreciate wildlife.</p>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Wildlife Explorer. Explore and appreciate our natural world.</p>
+        </div>
     </div>
+</footer>
 
-  </div>
-
-</div> 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script> 
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

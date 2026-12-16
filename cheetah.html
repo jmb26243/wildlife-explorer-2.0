@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the cheetah: its habitat, diet, physical characteristics, behavior, and conservation.">
+    <title>Cheetah Profile | Wildlife Explorer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar site-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            <span class="brand-icon">🌿</span>
+            Wildlife Explorer
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#siteMenu"
+                aria-controls="siteMenu"
+                aria-label="Open navigation menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+    </div>
+</nav>
+
+<!-- RIGHT-SIDE NAVIGATION MENU -->
+<div class="offcanvas offcanvas-end wildlife-offcanvas"
+     tabindex="-1"
+     id="siteMenu"
+     aria-labelledby="siteMenuLabel">
+
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="siteMenuLabel">
+            🌿 Wildlife Explorer
+        </h5>
+
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close menu">
+        </button>
+    </div>
+
+    <div class="offcanvas-body">
+
+        <p class="menu-heading">EXPLORE</p>
+
+        <a class="menu-link" href="index.html">
+            <span>🏠</span> Home
+        </a>
+
+        <a class="menu-link active" href="explore.html" aria-current="page">
+            <span>🐾</span> Explore Animals
+        </a>
+
+        <a class="menu-link" href="backyard.html">
+            <span>📍</span> Explore Your Backyard
+        </a>
+
+        <a class="menu-link" href="habitats.html">
+            <span>🌳</span> Habitats
+        </a>
+
+        <a class="menu-link" href="conservation.html">
+            <span>🌎</span> Conservation
+        </a>
+
+        <a class="menu-link" href="quiz.html">
+            <span>🧠</span> Wildlife Quiz
+        </a>
+
+        <div class="menu-divider"></div>
+
+        <p class="menu-heading">ANIMAL CATEGORIES</p>
+
+        <a class="menu-link" href="mammals.html">
+            Mammals
+        </a>
+
+        <a class="menu-link" href="birds.html">
+            Birds
+        </a>
+
+        <a class="menu-link" href="reptiles.html">
+            Reptiles
+        </a>
+
+        <a class="menu-link" href="amphibians.html">
+            Amphibians
+        </a>
+
+        <a class="menu-link" href="fish.html">
+            Fish
+        </a>
+
+        <div class="menu-divider"></div>
+
+        <p class="menu-heading">YOUR WILDLIFE EXPLORER</p>
+
+        <a class="menu-link" href="collection.html">
+            ⭐ My Collection
+        </a>
+
+        <a class="menu-link" href="contact.html">
+            ✉️ Contact
+        </a>
+
+    </div>
+</div>
+
+<main>
+
+    <!-- BREADCRUMB -->
+    <div class="container profile-breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="explore.html">Explore Animals</a>
+        <span>/</span>
+        <span>Cheetah</span>
+    </div>
+
+    <!-- PROFILE HERO -->
+    <section class="profile-hero">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6">
+                    <span class="profile-category">MAMMAL · FELIDAE</span>
+
+                    <h1>Cheetah</h1>
+
+                    <p class="scientific-name">
+                        <em>Acinonyx jubatus</em>
+                    </p>
+
+                    <p class="profile-intro">
+                        Built for speed and recognized by its spotted coat,
+                        the cheetah is one of the most remarkable predators
+                        in the animal kingdom.
+                    </p>
+
+                    <a href="#overview" class="btn btn-explore">
+                        Discover the Cheetah →
+                    </a>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="profile-hero-image">
+                        <img src="cheetah.jpg"
+                             alt="Cheetah running across an open landscape">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- QUICK FACTS -->
+    <section class="profile-facts-section">
+        <div class="container">
+            <div class="profile-facts">
+
+                <div class="fact-card">
+                    <span class="fact-icon">🌍</span>
+                    <span class="fact-label">HABITAT</span>
+                    <strong>Grasslands</strong>
+                </div>
+
+                <div class="fact-card">
+                    <span class="fact-icon">🍖</span>
+                    <span class="fact-label">DIET</span>
+                    <strong>Carnivore</strong>
+                </div>
+
+                <div class="fact-card">
+                    <span class="fact-icon">🐾</span>
+                    <span class="fact-label">CLASS</span>
+                    <strong>Mammal</strong>
+                </div>
+
+                <div class="fact-card">
+                    <span class="fact-icon">⚠️</span>
+                    <span class="fact-label">IUCN STATUS</span>
+                    <strong>Vulnerable</strong>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section class="profile-content-section" id="overview">
+        <div class="container">
+            <div class="row g-5">
+
+                <div class="col-lg-8">
+                    <span class="section-eyebrow">GET TO KNOW THIS SPECIES</span>
+                    <h2>Overview</h2>
+
+                    <p>
+                        The cheetah is a large cat native to parts of Africa
+                        and a small region of Iran. It is especially well known
+                        for its incredible acceleration and ability to reach
+                        high speeds over short distances.
+                    </p>
+
+                    <p>
+                        Unlike most other big cats, cheetahs have a slender
+                        body, long legs, and a flexible spine that help them
+                        move quickly. Their distinctive black spots provide
+                        camouflage in open grassland environments.
+                    </p>
+
+                    <p>
+                        Cheetahs generally hunt during the day, relying on
+                        excellent eyesight to locate prey. They use short,
+                        powerful bursts of speed to chase animals such as
+                        gazelles and other small to medium-sized ungulates.
+                    </p>
+
+                    <div class="profile-highlight">
+                        <strong>Did you know?</strong>
+                        <p>
+                            Cheetahs have distinctive dark lines running from
+                            the inner corners of their eyes down toward their
+                            mouths. These are often called tear marks.
+                        </p>
+                    </div>
+
+                    <!-- PHYSICAL CHARACTERISTICS -->
+                    <div class="profile-topic">
+                        <h2>Physical characteristics</h2>
+
+                        <p>
+                            Cheetahs have a lightweight build designed for
+                            rapid movement. Their long legs, narrow waist,
+                            deep chest, and flexible spine help them accelerate
+                            and maneuver during a chase.
+                        </p>
+
+                        <ul class="profile-list">
+                            <li>Golden-yellow coat covered in solid black spots.</li>
+                            <li>Distinctive dark tear marks on the face.</li>
+                            <li>Long tail that helps with balance and turning.</li>
+                            <li>Long legs and a flexible spine adapted for running.</li>
+                        </ul>
+                    </div>
+
+                    <!-- DIET -->
+                    <div class="profile-topic">
+                        <h2>Diet and hunting behavior</h2>
+
+                        <p>
+                            Cheetahs are carnivores. Their diet mainly consists
+                            of smaller and medium-sized hoofed animals,
+                            including gazelles and young antelope.
+                        </p>
+
+                        <p>
+                            They typically use their eyesight to locate prey,
+                            approach carefully, and then launch a fast chase.
+                            Because these pursuits require considerable energy,
+                            cheetahs need time to recover after a hunt.
+                        </p>
+                    </div>
+
+                    <!-- HABITAT -->
+                    <div class="profile-topic">
+                        <h2>Habitat and geographic range</h2>
+
+                        <p>
+                            Cheetahs are most commonly associated with open
+                            grasslands, savannas, and other landscapes where
+                            visibility helps them spot prey.
+                        </p>
+
+                        <p>
+                            Today, wild cheetah populations are concentrated
+                            mainly in parts of Africa. A small population of
+                            Asiatic cheetahs survives in Iran.
+                        </p>
+                    </div>
+
+                    <!-- CONSERVATION -->
+                    <div class="profile-topic">
+                        <h2>Conservation</h2>
+
+                        <div class="conservation-panel">
+                            <span class="conservation-label">IUCN RED LIST</span>
+                            <h3>Vulnerable</h3>
+
+                            <p>
+                                Cheetahs face threats including habitat loss,
+                                declining prey populations, conflict with
+                                people, and illegal wildlife trade.
+                            </p>
+
+                            <p>
+                                Conservation efforts focus on protecting
+                                habitats, reducing human-wildlife conflict,
+                                and supporting the long-term survival of
+                                wild populations.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- INTERESTING FACTS -->
+                    <div class="profile-topic">
+                        <h2>Interesting facts</h2>
+
+                        <div class="interesting-facts">
+                            <div class="interesting-fact">
+                                <span>01</span>
+                                <p>Cheetahs are the fastest land animals.</p>
+                            </div>
+
+                            <div class="interesting-fact">
+                                <span>02</span>
+                                <p>They cannot roar like lions and tigers.</p>
+                            </div>
+
+                            <div class="interesting-fact">
+                                <span>03</span>
+                                <p>Their tails help them balance and change direction while running.</p>
+                            </div>
+
+                            <div class="interesting-fact">
+                                <span>04</span>
+                                <p>Unlike most cats, cheetahs have semi-retractable claws that provide traction.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- SIDEBAR -->
+                <aside class="col-lg-4">
+                    <div class="profile-sidebar">
+                        <h3>Species at a glance</h3>
+
+                        <div class="sidebar-detail">
+                            <span>Scientific name</span>
+                            <strong><em>Acinonyx jubatus</em></strong>
+                        </div>
+
+                        <div class="sidebar-detail">
+                            <span>Kingdom</span>
+                            <strong>Animalia</strong>
+                        </div>
+
+                        <div class="sidebar-detail">
+                            <span>Class</span>
+                            <strong>Mammalia</strong>
+                        </div>
+
+                        <div class="sidebar-detail">
+                            <span>Family</span>
+                            <strong>Felidae</strong>
+                        </div>
+
+                        <div class="sidebar-detail">
+                            <span>Order</span>
+                            <strong>Carnivora</strong>
+                        </div>
+
+                        <div class="sidebar-detail">
+                            <span>Diet</span>
+                            <strong>Carnivorous</strong>
+                        </div>
+
+                        <a href="mammals.html" class="sidebar-link">
+                            Explore more mammals →
+                        </a>
+                    </div>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BACK TO DIRECTORY -->
+    <section class="profile-end-section">
+        <div class="container text-center">
+            <span class="section-eyebrow">KEEP DISCOVERING</span>
+            <h2>There's a whole world of wildlife to explore.</h2>
+            <p>Continue your journey and meet more incredible species.</p>
+
+            <a href="explore.html" class="btn btn-explore">
+                Browse All Animals →
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <a class="footer-brand" href="index.html">🌿 Wildlife Explorer</a>
+            <p>Discover. Explore. Appreciate wildlife.</p>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Wildlife Explorer. Explore and appreciate our natural world.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

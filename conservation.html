@@ -1,0 +1,586 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover threatened wildlife, conservation challenges, and ways to protect animals and their habitats.">
+    <title>Conservation Insights | Wildlife Explorer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+
+<body>
+
+<nav class="navbar site-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            <span class="brand-icon">🌿</span>
+            Wildlife Explorer
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#siteMenu"
+                aria-controls="siteMenu"
+                aria-label="Open navigation menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+    </div>
+</nav>
+
+<!-- RIGHT-SIDE NAVIGATION MENU -->
+<div class="offcanvas offcanvas-end wildlife-offcanvas"
+     tabindex="-1"
+     id="siteMenu"
+     aria-labelledby="siteMenuLabel">
+
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="siteMenuLabel">
+            🌿 Wildlife Explorer
+        </h5>
+
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close menu">
+        </button>
+    </div>
+
+    <div class="offcanvas-body">
+
+        <p class="menu-heading">EXPLORE</p>
+
+        <a class="menu-link" href="index.html">
+            <span>🏠</span> Home
+        </a>
+
+        <a class="menu-link" href="explore.html">
+            <span>🐾</span> Explore Animals
+        </a>
+
+        <a class="menu-link" href="backyard.html">
+            <span>📍</span> Explore Your Backyard
+        </a>
+
+        <a class="menu-link" href="habitats.html">
+            <span>🌳</span> Habitats
+        </a>
+
+        <a class="menu-link active" href="conservation.html" aria-current="page">
+            <span>🌎</span> Conservation
+        </a>
+
+        <a class="menu-link" href="quiz.html">
+            <span>🧠</span> Wildlife Quiz
+        </a>
+
+        <div class="menu-divider"></div>
+
+        <p class="menu-heading">ANIMAL CATEGORIES</p>
+
+        <a class="menu-link" href="mammals.html">
+            Mammals
+        </a>
+
+        <a class="menu-link" href="birds.html">
+            Birds
+        </a>
+
+        <a class="menu-link" href="reptiles.html">
+            Reptiles
+        </a>
+
+        <a class="menu-link" href="amphibians.html">
+            Amphibians
+        </a>
+
+        <a class="menu-link" href="fish.html">
+            Fish
+        </a>
+
+        <div class="menu-divider"></div>
+
+        <p class="menu-heading">YOUR WILDLIFE EXPLORER</p>
+
+        <a class="menu-link" href="collection.html">
+            ⭐ My Collection
+        </a>
+
+        <a class="menu-link" href="contact.html">
+            ✉️ Contact
+        </a>
+
+    </div>
+</div>
+
+<main>
+
+    <!-- HERO -->
+    <section class="conservation-hero">
+        <div class="container text-center">
+            <span class="section-eyebrow">PROTECTING THE NATURAL WORLD</span>
+            <h1>Conservation Insights</h1>
+            <p>
+                Discover the challenges facing wildlife and learn
+                how we can help protect the animals and habitats
+                that make our planet extraordinary.
+            </p>
+            <a href="#species" class="btn btn-explore">
+                Meet Threatened Wildlife →
+            </a>
+        </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="conservation-intro">
+        <div class="container">
+            <div class="conservation-intro-content">
+                <span class="section-eyebrow">WHY CONSERVATION MATTERS</span>
+                <h2>Protecting wildlife means protecting our planet.</h2>
+                <p>
+                    Animals play important roles in healthy ecosystems.
+                    Protecting their habitats and reducing threats helps
+                    preserve biodiversity for future generations.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPECIES SPOTLIGHT -->
+    <section class="conservation-species-section" id="species">
+        <div class="container">
+
+            <div class="conservation-section-heading">
+                <div>
+                    <span class="section-eyebrow">SPECIES SPOTLIGHT</span>
+                    <h2>Wildlife that needs our attention</h2>
+                    <p>
+                        Explore selected species and their global
+                        conservation assessments.
+                    </p>
+                </div>
+            </div>
+
+            <div class="conservation-filter-bar"
+                 role="group"
+                 aria-label="Filter species by conservation status">
+
+                <button class="conservation-filter active"
+                        type="button"
+                        data-status-filter="all"
+                        aria-pressed="true">
+                    All Species
+                </button>
+
+                <button class="conservation-filter"
+                        type="button"
+                        data-status-filter="Endangered"
+                        aria-pressed="false">
+                    Endangered
+                </button>
+
+                <button class="conservation-filter"
+                        type="button"
+                        data-status-filter="Vulnerable"
+                        aria-pressed="false">
+                    Vulnerable
+                </button>
+
+                <button class="conservation-filter"
+                        type="button"
+                        data-status-filter="Near Threatened"
+                        aria-pressed="false">
+                    Near Threatened
+                </button>
+
+            </div>
+
+            <div class="row g-4" id="conservationSpeciesGrid">
+
+                <!-- CHEETAH -->
+                <div class="col-sm-6 col-lg-4 conservation-item"
+                     data-status="Vulnerable">
+                    <article class="conservation-card">
+                        <img src="cheetah.jpg" alt="Cheetah running across a grassland">
+
+                        <div class="conservation-card-body">
+                            <span class="conservation-status status-vulnerable">
+                                Vulnerable · VU
+                            </span>
+
+                            <h3>Cheetah</h3>
+                            <p class="scientific-name">Acinonyx jubatus</p>
+
+                            <p>
+                                Cheetahs face habitat degradation,
+                                conflict with people, and pressures
+                                on their prey.
+                            </p>
+
+                            <div class="conservation-detail">
+                                <strong>Key concerns</strong>
+                                <span>Habitat loss and human-wildlife conflict</span>
+                            </div>
+
+                            <a href="cheetah.html" class="card-link">
+                                View Cheetah Profile →
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- JAGUAR -->
+                <div class="col-sm-6 col-lg-4 conservation-item"
+                     data-status="Near Threatened">
+                    <article class="conservation-card">
+                        <img src="jaguar.jpg" alt="Jaguar in a tropical forest">
+
+                        <div class="conservation-card-body">
+                            <span class="conservation-status status-near">
+                                Near Threatened · NT
+                            </span>
+
+                            <h3>Jaguar</h3>
+                            <p class="scientific-name">Panthera onca</p>
+
+                            <p>
+                                Jaguars have lost significant portions
+                                of their historic range and face
+                                pressure from habitat fragmentation.
+                            </p>
+
+                            <div class="conservation-detail">
+                                <strong>Key concerns</strong>
+                                <span>Habitat fragmentation and conflict</span>
+                            </div>
+
+                            <a href="animal.html?animal=jaguar" class="card-link">
+                                View Jaguar Profile →
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- KOMODO DRAGON -->
+                <div class="col-sm-6 col-lg-4 conservation-item"
+                     data-status="Endangered">
+                    <article class="conservation-card">
+                        <img src="komododragon.jpg" alt="Komodo dragon in its natural habitat">
+
+                        <div class="conservation-card-body">
+                            <span class="conservation-status status-endangered">
+                                Endangered · EN
+                            </span>
+
+                            <h3>Komodo Dragon</h3>
+                            <p class="scientific-name">Varanus komodoensis</p>
+
+                            <p>
+                                This island-dwelling reptile faces
+                                environmental pressures and a naturally
+                                restricted geographic range.
+                            </p>
+
+                            <div class="conservation-detail">
+                                <strong>Key concerns</strong>
+                                <span>Habitat changes and climate pressures</span>
+                            </div>
+
+                            <a href="animal.html?animal=komodo-dragon" class="card-link">
+                                View Komodo Dragon Profile →
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- WHALE SHARK -->
+                <div class="col-sm-6 col-lg-4 conservation-item"
+                     data-status="Endangered">
+                    <article class="conservation-card">
+                        <img src="whaleshark.jpg" alt="Whale shark swimming underwater">
+
+                        <div class="conservation-card-body">
+                            <span class="conservation-status status-endangered">
+                                Endangered · EN
+                            </span>
+
+                            <h3>Whale Shark</h3>
+                            <p class="scientific-name">Rhincodon typus</p>
+
+                            <p>
+                                Whale sharks are affected by fishing
+                                pressures, accidental capture, and
+                                other human activities.
+                            </p>
+
+                            <div class="conservation-detail">
+                                <strong>Key concerns</strong>
+                                <span>Fishing pressure and accidental capture</span>
+                            </div>
+
+                            <a href="animal.html?animal=whale-shark" class="card-link">
+                                View Whale Shark Profile →
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- AFRICAN SAVANNA ELEPHANT -->
+                <div class="col-sm-6 col-lg-4 conservation-item"
+                     data-status="Endangered">
+                    <article class="conservation-card">
+                        <img src="elephant.webp" alt="African savanna elephant">
+
+                        <div class="conservation-card-body">
+                            <span class="conservation-status status-endangered">
+                                Endangered · EN
+                            </span>
+
+                            <h3>African Savanna Elephant</h3>
+                            <p class="scientific-name">Loxodonta africana</p>
+
+                            <p>
+                                African savanna elephants face threats
+                                from poaching and the loss and
+                                fragmentation of habitat.
+                            </p>
+
+                            <div class="conservation-detail">
+                                <strong>Key concerns</strong>
+                                <span>Poaching and habitat loss</span>
+                            </div>
+
+                            <a href="animal.html?animal=elephant" class="card-link">
+                                View Elephant Profile →
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+
+            <p class="conservation-source-note">
+                Conservation categories are based on the IUCN Red List
+                assessments cited in this page. Assessments can change
+                over time. The African savanna elephant is listed
+                separately from the African forest elephant.
+            </p>
+
+            <p class="conservation-source-links">
+                Sources:
+                <a href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer">IUCN Red List</a> ·
+                <a href="https://www.cms.int/species/acinonyx-jubatus" target="_blank" rel="noopener noreferrer">Cheetah</a> ·
+                <a href="https://www.panthera.org/cat/jaguar" target="_blank" rel="noopener noreferrer">Jaguar</a> ·
+                <a href="https://iucn-mlsg.org/species/southeast-asian-species-2/varanus-komodoensis/" target="_blank" rel="noopener noreferrer">Komodo Dragon</a> ·
+                <a href="https://www.cms.int/species/rhincodon-typus" target="_blank" rel="noopener noreferrer">Whale Shark</a> ·
+                <a href="https://iucn.org/news/species/202103/african-elephant-species-now-endangered-and-critically-endangered-iucn-red-list" target="_blank" rel="noopener noreferrer">African Elephants</a>
+            </p>
+
+        </div>
+    </section>
+
+    <!-- THREATS -->
+    <section class="conservation-threats-section">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <span class="section-eyebrow">UNDERSTANDING THE CHALLENGES</span>
+                <h2>Major threats to wildlife</h2>
+                <p>
+                    Many species face several connected challenges.
+                    Understanding these threats is an important step
+                    toward protecting biodiversity.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+                    <article class="threat-card">
+                        <div class="threat-icon">🌳</div>
+                        <h3>Habitat Loss</h3>
+                        <p>
+                            Deforestation, construction, and land
+                            conversion can destroy or divide the
+                            places animals depend on.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <article class="threat-card">
+                        <div class="threat-icon">🌡️</div>
+                        <h3>Climate Change</h3>
+                        <p>
+                            Changing temperatures and weather patterns
+                            can affect food supplies, migration,
+                            and suitable habitats.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <article class="threat-card">
+                        <div class="threat-icon">🗑️</div>
+                        <h3>Pollution</h3>
+                        <p>
+                            Plastic, chemicals, and other pollutants
+                            can contaminate ecosystems and harm
+                            wildlife.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <article class="threat-card">
+                        <div class="threat-icon">🐾</div>
+                        <h3>Poaching & Illegal Trade</h3>
+                        <p>
+                            Illegal hunting and wildlife trade can
+                            reduce animal populations and disrupt
+                            ecosystems.
+                        </p>
+                    </article>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW TO HELP -->
+    <section class="conservation-action-section">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <span class="section-eyebrow">SMALL ACTIONS MATTER</span>
+                <h2>How you can help protect wildlife</h2>
+                <p>
+                    Everyone can take steps to support a healthier
+                    environment and protect biodiversity.
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="action-card">
+                        <span class="action-number">01</span>
+                        <h3>Protect Natural Habitats</h3>
+                        <p>
+                            Support habitat restoration, plant
+                            native species, and avoid disturbing
+                            local wildlife.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="action-card">
+                        <span class="action-number">02</span>
+                        <h3>Reduce Pollution</h3>
+                        <p>
+                            Reduce littering, recycle
+                            when able, and dispose of waste
+                            properly.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="action-card">
+                        <span class="action-number">03</span>
+                        <h3>Make Informed Choices</h3>
+                        <p>
+                            Learn about activities
+                            that may contribute to habitat
+                            destruction or harm natural habitats.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="action-card">
+                        <span class="action-number">04</span>
+                        <h3>Support Conservation</h3>
+                        <p>
+                            Consider supporting reputable wildlife
+                            organizations and habitat protection
+                            projects.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="action-card">
+                        <span class="action-number">05</span>
+                        <h3>Respect Wildlife</h3>
+                        <p>
+                            Observe animals responsibly. Keep a
+                            safe distance and never disturb
+                            nests or dens.
+                        </p>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <article class="action-card">
+                        <span class="action-number">06</span>
+                        <h3>Spread Awareness</h3>
+                        <p>
+                            Share reliable information and
+                            encourage others to appreciate
+                            and protect wildlife.
+                        </p>
+                    </article>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="conservation-closing">
+        <div class="container text-center">
+            <h2>Every species matters.</h2>
+            <p>
+                Continue exploring wildlife and discover how
+                animals, habitats, and ecosystems are connected.
+            </p>
+            <a href="explore.html" class="btn btn-explore">
+                Explore All Animals →
+            </a>
+            <a href="habitats.html" class="btn btn-outline-explore">
+                Explore Habitats
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <a class="footer-brand" href="index.html">🌿 Wildlife Explorer</a>
+            <p>Discover. Explore. Appreciate wildlife.</p>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Wildlife Explorer. Explore and appreciate our natural world.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="conservation.js"></script>
+
+</body>
+</html>

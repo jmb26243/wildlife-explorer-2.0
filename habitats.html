@@ -1,0 +1,353 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore wildlife habitats and discover the animals that live in them.">
+    <title>Explore Habitats | Wildlife Explorer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+
+<body>
+
+<nav class="navbar site-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            <span class="brand-icon">🌿</span>
+            Wildlife Explorer
+        </a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#siteMenu"
+                aria-controls="siteMenu"
+                aria-label="Open navigation menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+    </div>
+</nav>
+
+<!-- RIGHT-SIDE NAVIGATION MENU -->
+<div class="offcanvas offcanvas-end wildlife-offcanvas"
+     tabindex="-1"
+     id="siteMenu"
+     aria-labelledby="siteMenuLabel">
+
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="siteMenuLabel">
+            🌿 Wildlife Explorer
+        </h5>
+
+        <button type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close menu">
+        </button>
+    </div>
+
+    <div class="offcanvas-body">
+
+        <p class="menu-heading">EXPLORE</p>
+
+        <a class="menu-link" href="index.html">
+            <span>🏠</span> Home
+        </a>
+
+        <a class="menu-link" href="explore.html">
+            <span>🐾</span> Explore Animals
+        </a>
+
+        <a class="menu-link" href="backyard.html">
+            <span>📍</span> Explore Your Backyard
+        </a>
+
+        <a class="menu-link active" href="habitats.html" aria-current="page">
+            <span>🌳</span> Habitats
+        </a>
+
+        <a class="menu-link" href="conservation.html">
+            <span>🌎</span> Conservation
+        </a>
+
+        <a class="menu-link" href="quiz.html">
+            <span>🧠</span> Wildlife Quiz
+        </a>
+
+        <div class="menu-divider"></div>
+
+        <p class="menu-heading">ANIMAL CATEGORIES</p>
+
+        <a class="menu-link" href="mammals.html">
+            Mammals
+        </a>
+
+        <a class="menu-link" href="birds.html">
+            Birds
+        </a>
+
+        <a class="menu-link" href="reptiles.html">
+            Reptiles
+        </a>
+
+        <a class="menu-link" href="amphibians.html">
+            Amphibians
+        </a>
+
+        <a class="menu-link" href="fish.html">
+            Fish
+        </a>
+
+        <div class="menu-divider"></div>
+
+        <p class="menu-heading">YOUR WILDLIFE EXPLORER</p>
+
+        <a class="menu-link" href="collection.html">
+            ⭐ My Collection
+        </a>
+
+        <a class="menu-link" href="contact.html">
+            ✉️ Contact
+        </a>
+
+    </div>
+</div>
+
+<main>
+
+    <!-- HABITATS HERO -->
+    <section class="habitats-hero">
+        <div class="container text-center">
+            <span class="section-eyebrow">DISCOVER THE WORLD AROUND US</span>
+            <h1>Explore Earth's Habitats</h1>
+            <p>
+                From dense tropical forests to colorful coral reefs,
+                discover the environments that make life on Earth possible.
+            </p>
+        </div>
+    </section>
+
+    <!-- HABITAT INTRODUCTION -->
+    <section class="habitats-intro">
+        <div class="container">
+            <div class="habitats-intro-content">
+                <span class="section-eyebrow">A WORLD OF DIVERSITY</span>
+                <h2>Every habitat has a story.</h2>
+                <p>
+                    A habitat provides animals with the food, water, shelter,
+                    and space they need to survive. Explore different
+                    environments and meet some of the animals that call
+                    them home.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HABITAT FILTERS -->
+    <section class="habitat-explorer-section">
+        <div class="container">
+
+            <div class="text-center mb-4">
+                <span class="section-eyebrow">FIND YOUR ENVIRONMENT</span>
+                <h2>Explore by habitat</h2>
+                <p class="habitat-section-description">
+                    Choose an environment to discover its wildlife.
+                </p>
+            </div>
+
+            <div class="habitat-filters" role="group" aria-label="Filter habitats">
+                <button class="habitat-filter active"
+                        type="button"
+                        data-habitat-filter="all"
+                        aria-pressed="true">
+                    All Habitats
+                </button>
+
+                <button class="habitat-filter"
+                        type="button"
+                        data-habitat-filter="rainforest"
+                        aria-pressed="false">
+                    Rainforests
+                </button>
+
+                <button class="habitat-filter"
+                        type="button"
+                        data-habitat-filter="grassland"
+                        aria-pressed="false">
+                    Grasslands
+                </button>
+
+                <button class="habitat-filter"
+                        type="button"
+                        data-habitat-filter="marine"
+                        aria-pressed="false">
+                    Marine
+                </button>
+
+                <button class="habitat-filter"
+                        type="button"
+                        data-habitat-filter="freshwater"
+                        aria-pressed="false">
+                    Freshwater
+                </button>
+            </div>
+
+            <!-- HABITAT CARDS -->
+            <div class="row g-4" id="habitatGrid">
+
+                <div class="col-md-6 habitat-item" data-habitat="rainforest">
+                    <article class="habitat-card">
+                        <img src="jaguar.jpg" alt="Jaguar in a tropical forest">
+                        <div class="habitat-card-body">
+                            <span class="habitat-tag">TROPICAL ENVIRONMENTS</span>
+                            <h3>Rainforests</h3>
+                            <p>
+                                Warm, humid forests with dense vegetation,
+                                abundant rainfall, and remarkable biodiversity.
+                            </p>
+                            <div class="habitat-details">
+                                <span>🌧️ High rainfall</span>
+                                <span>🌳 Dense vegetation</span>
+                            </div>
+                            <button class="habitat-view-button"
+                                    type="button"
+                                    data-habitat-select="rainforest">
+                                Explore Rainforest Animals →
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 habitat-item" data-habitat="grassland">
+                    <article class="habitat-card">
+                        <img src="cheetah.jpg" alt="Cheetah running across a grassland">
+                        <div class="habitat-card-body">
+                            <span class="habitat-tag">OPEN LANDSCAPES</span>
+                            <h3>Grasslands & Savannas</h3>
+                            <p>
+                                Open landscapes dominated by grasses, with
+                                scattered trees and diverse grazing wildlife.
+                            </p>
+                            <div class="habitat-details">
+                                <span>☀️ Seasonal rainfall</span>
+                                <span>🌾 Open vegetation</span>
+                            </div>
+                            <button class="habitat-view-button"
+                                    type="button"
+                                    data-habitat-select="grassland">
+                                Explore Grassland Animals →
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 habitat-item" data-habitat="marine">
+                    <article class="habitat-card">
+                        <img src="clownfish.jpg" alt="Clownfish swimming among sea anemones">
+                        <div class="habitat-card-body">
+                            <span class="habitat-tag">OCEAN ENVIRONMENTS</span>
+                            <h3>Coral Reefs & Oceans</h3>
+                            <p>
+                                Underwater ecosystems filled with marine life,
+                                from colorful reef fish to large ocean animals.
+                            </p>
+                            <div class="habitat-details">
+                                <span>🌊 Saltwater</span>
+                                <span>🐠 Marine biodiversity</span>
+                            </div>
+                            <button class="habitat-view-button"
+                                    type="button"
+                                    data-habitat-select="marine">
+                                Explore Marine Animals →
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 habitat-item" data-habitat="freshwater">
+                    <article class="habitat-card">
+                        <img src="bullfrog.jpg" alt="Bullfrog beside freshwater">
+                        <div class="habitat-card-body">
+                            <span class="habitat-tag">FRESHWATER ENVIRONMENTS</span>
+                            <h3>Wetlands & Freshwater</h3>
+                            <p>
+                                Ponds, lakes, rivers, and wetlands that support
+                                amphibians, reptiles, fish, and many other animals.
+                            </p>
+                            <div class="habitat-details">
+                                <span>💧 Freshwater</span>
+                                <span>🌱 Aquatic vegetation</span>
+                            </div>
+                            <button class="habitat-view-button"
+                                    type="button"
+                                    data-habitat-select="freshwater">
+                                Explore Freshwater Animals →
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+
+            <!-- ANIMAL RESULTS -->
+            <section class="habitat-animal-results" id="habitatAnimalResults" hidden>
+                <div class="habitat-results-heading">
+                    <div>
+                        <span class="section-eyebrow">WILDLIFE DIRECTORY</span>
+                        <h2 id="habitatResultsTitle">Animals of this habitat</h2>
+                        <p id="habitatResultsDescription"></p>
+                    </div>
+                    <button type="button" class="habitat-clear-button" id="clearHabitat">
+                        Show all habitats
+                    </button>
+                </div>
+
+                <div class="row g-4" id="habitatAnimalGrid"></div>
+            </section>
+
+        </div>
+    </section>
+
+    <!-- CLOSING SECTION -->
+    <section class="habitats-closing">
+        <div class="container text-center">
+            <h2>Want to meet more animals?</h2>
+            <p>
+                Continue your wildlife journey by exploring our complete
+                animal directory.
+            </p>
+            <a href="explore.html" class="btn btn-explore">
+                Explore All Animals →
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-content">
+            <a class="footer-brand" href="index.html">🌿 Wildlife Explorer</a>
+            <p>Discover. Explore. Appreciate wildlife.</p>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Wildlife Explorer. Explore and appreciate our natural world.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="habitats.js"></script>
+
+</body>
+</html>
